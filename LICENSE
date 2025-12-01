@@ -1,0 +1,123 @@
+CWT Protected Open Source License v1.0
+
+Copyright (c) 2025 Create With Tech (CWT)
+https://cwt.build
+All rights reserved.
+
+---
+
+Ownership and Attribution
+
+This software ("@cwt-build/backfire") is the exclusive intellectual property of
+Create With Tech (CWT) and its contributors. The original source code,
+documentation, and branding are owned by CWT.
+
+Grant of License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, and modify the Software for personal and commercial purposes, subject to
+the following conditions:
+
+Required Conditions
+
+1. Attribution Requirement
+   - You MUST retain the copyright notice in all copies or substantial portions
+     of the Software
+   - You MUST credit "Create With Tech (CWT)" as the original author in any
+     documentation, derivative works, or promotional materials
+   - You MUST include a link to https://cwt.build in any public-facing
+     documentation
+
+2. Name Protection
+   - You CANNOT republish this software under the name "@cwt-build/backfire" or any
+     name containing "cwt", "Create With Tech", "backfire", or confusingly similar branding
+   - You CANNOT remove, alter, or obscure CWT branding, logos, or attribution
+     from the documentation
+   - If you create a derivative work, it MUST have a clearly different name that
+     does not imply CWT endorsement
+
+3. Redistribution Restrictions
+   - You MAY use this software in your own projects and applications
+   - You MAY modify the code for your own needs
+   - You MAY distribute the unmodified software with proper attribution
+   - You CANNOT republish this package to npm, GitHub, or other package
+     registries under any name without explicit written permission from CWT
+   - You CANNOT claim this work as your own creation
+
+4. Commercial Use
+   - You MAY use this software in commercial projects without additional fees
+   - If you create a competing product based on this code, you MUST clearly
+     indicate it is derived from CWT's work
+
+5. Derivative Works
+   - Derivative works MUST include this notice: "Based on @cwt-build/backfire by
+     Create With Tech (https://cwt.build)"
+   - Derivative works MUST NOT use CWT branding or imply official CWT
+     endorsement
+   - If you make improvements, we'd appreciate (but don't require) you
+     contributing them back to the original project
+
+Prohibited Actions
+
+You MAY NOT:
+
+1. Remove or modify copyright notices
+2. Remove CWT attribution from documentation
+3. Republish as your own package without clear differentiation
+4. Use CWT's name, logo, or branding to promote derivative works without
+   permission
+5. Patent any part of this software
+6. Hold CWT liable for any damages
+
+Termination
+
+Your rights under this license terminate automatically if you violate any of
+these terms. Upon termination, you must cease all use and distribution of the
+Software.
+
+Warranty Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+Limitation of Liability
+
+IN NO EVENT SHALL CREATE WITH TECH (CWT), ITS CONTRIBUTORS, OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Contact and Permissions
+
+For permissions beyond the scope of this license, commercial licensing
+inquiries, or questions:
+
+- Email: hello@cwt.build
+- Website: https://cwt.build
+
+Summary (Not Legal Advice)
+
+You CAN:
+
+- Use it in your projects (personal or commercial)
+- Modify it for your needs
+- Learn from the code
+- Share it with proper credit
+
+You CANNOT:
+
+- Republish it as your own package
+- Remove CWT attribution
+- Use CWT branding on derivatives
+- Claim you created it
+
+---
+
+This license protects CWT's intellectual property while allowing legitimate use
+of the software.
+
+Version: 1.0
+Last Updated: December 1, 2025
+Effective Date: December 1, 2025
