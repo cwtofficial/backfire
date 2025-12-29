@@ -1,6 +1,6 @@
 {
   "name": "@cwt-build/backfire",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Generate production-ready Node.js backend boilerplates in seconds",
   "main": "dist/index.js",
   "bin": {
